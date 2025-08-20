@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+@import 'swiper/css/pagination';
+
+
+@keyframes zoomIn {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes slideInLeft {
+  0% { transform: translateX(-50px); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+.animate-zoomIn {
+  animation: zoomIn 1.5s ease-out forwards;
+}
+
+.animate-slideInLeft {
+  animation: slideInLeft 1.5s ease-out forwards;
+}
+
+@keyframes scroll-equal {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-scroll-equal {
+  animation: scroll-equal 25s linear infinite;
+}
+
+.swiper-pagination-custom .swiper-pagination-bullet {
+  background-color: #98f5a9;
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  opacity: 0.6;
+  transition: all 0.3s ease;
+}
+
+.swiper-pagination-custom .swiper-pagination-bullet-active {
+  background-color: #49c560;
+  opacity: 1;
+}

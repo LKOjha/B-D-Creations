@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Vivi",
+    "company": "Lifestyle Blogger",
+    "image": "/testimonials/lokesh.jpg",
+    "quote": "I absolutely love their handmade accessories! Great quality and unique "
+  },
+  {
+    "name": "Robin",
+    "company": "Gift Store Owner",
+    "image": "/testimonials/t1.jpg",
+    "quote": "Perfect products for my store. Always delivered on time and well packed."
+  },
+  {
+    "name": "Nami",
+    "company": "Artist & Crafter",
+    "image": "/testimonials/t2.jpg",
+    "quote": "Perfect products for my store. Always delivered on time and well packed."
+    
+  },
+  {
+    "name": "Alvida",
+    "company": "Artist & Crafter",
+    "image": "/testimonials/t.jpg",
+    "quote": "Perfect products for my store. Always delivered on time and well packed."
+   
+  }
+]
